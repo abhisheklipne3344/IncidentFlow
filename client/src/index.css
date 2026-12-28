@@ -1,0 +1,286 @@
+@import '@fontsource-variable/inter/index.css';
+@import 'tailwindcss';
+:root {
+  font-family: 'Inter Variable', sans-serif;
+  color: #142038;
+  background: #f5f7fb;
+  --blue: #225fee;
+  --muted: #617088;
+  --line: #e2e7ef;
+  --nav: #101c34;
+  font-size: 14px;
+  line-height: 1.5;
+  font-synthesis: none;
+}
+body {
+  margin: 0;
+}
+button,
+a,
+select {
+  cursor: pointer;
+  transition:
+    color 0.15s,
+    background 0.15s;
+}
+button:disabled,
+fieldset:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+button:disabled {
+  cursor: not-allowed;
+}
+:focus-visible {
+  outline: 3px solid #87b3ff;
+  outline-offset: 2px;
+}
+h1,
+h2,
+h3,
+strong {
+  font-weight: 650;
+  letter-spacing: -0.025em;
+}
+h1 {
+  font-size: 29px;
+  line-height: 1.25;
+  font-weight: 720;
+}
+h2 {
+  font-size: 16px;
+}
+h3 {
+  font-size: 15px;
+}
+p,
+small {
+  color: var(--muted);
+}
+p,
+h1,
+td,
+dd,
+dialog {
+  overflow-wrap: anywhere;
+}
+.btn,
+.link,
+.back {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-weight: 550;
+  white-space: nowrap;
+  font-size: 13px;
+}
+.btn {
+  padding: 0 14px;
+  height: 39px;
+  border-radius: 8px;
+}
+.btn svg,
+.back svg,
+header svg,
+.search svg {
+  width: 17px;
+  height: 17px;
+}
+.secondary {
+  background: white;
+  border: 1px solid #dbe1eb;
+  box-shadow: 0 1px 2px #13254608;
+}
+.primary {
+  background: var(--blue);
+  color: white;
+  box-shadow: 0 2px 4px #235dee22;
+}
+.primary:hover {
+  background: #174dcb;
+}
+.icon,
+.plain,
+.back {
+  color: var(--muted);
+}
+.icon {
+  padding: 0;
+  width: 32px;
+  height: 32px;
+}
+.icon:hover,
+.secondary:hover,
+.plain:hover {
+  color: var(--blue);
+  background: #eff5ff;
+}
+.link,
+.back:hover {
+  color: var(--blue);
+}
+.link:hover,
+.titlelink:hover {
+  text-decoration: underline;
+}
+.back {
+  margin-bottom: 20px;
+}
+.red,
+.error,
+.field b {
+  color: #cc3347;
+}
+.red:hover {
+  color: #bd2235;
+  background: #fff1f2;
+}
+.danger {
+  background: #d43248;
+  color: white;
+}
+.danger:hover {
+  background: #b52135;
+}
+.card {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  min-width: 0;
+  box-shadow: 0 2px 4px #1f355405;
+}
+.cardhead {
+  padding: 19px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.empty {
+  text-align: center;
+  padding: 32px 18px;
+  display: grid;
+  justify-items: center;
+  gap: 7px;
+  border-top: 1px solid var(--line);
+}
+.empty > span {
+  padding: 12px;
+  border-radius: 14px;
+  background: #edf4ff;
+  color: var(--blue);
+  margin-bottom: 4px;
+}
+.empty p {
+  font-size: 13px;
+}
+.empty a {
+  margin-top: 6px;
+}
+.skeleton {
+  display: grid;
+  gap: 20px;
+}
+.skeleton div {
+  background: #e7ecf4;
+  border-radius: 14px;
+  height: 200px;
+}
+.skeleton div:first-child {
+  height: 100px;
+}
+dialog {
+  border: 0;
+  border-radius: 16px;
+  padding: 24px;
+  margin: auto;
+  width: min(440px, 93vw);
+  color: inherit;
+  box-shadow: 0 20px 60px #07172929;
+}
+dialog::backdrop {
+  background: #09142c70;
+}
+.actions {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+}
+input,
+textarea,
+select,
+.search {
+  font: inherit;
+  min-width: 0;
+  width: 100%;
+  border: 1px solid #d6deea;
+  border-radius: 8px;
+  background: white;
+  color: #1d2b44;
+  padding: 10px 12px;
+}
+select {
+  padding-right: 24px;
+}
+input::placeholder,
+textarea::placeholder {
+  color: #77869d;
+}
+textarea {
+  resize: vertical;
+}
+input:focus,
+select:focus,
+textarea:focus,
+.search:focus-within {
+  outline: 0;
+  border-color: var(--blue);
+  box-shadow: 0 0 0 3px #2563eb18;
+}
+[aria-invalid='true'] {
+  border-color: #da4252;
+}
+.field {
+  display: grid;
+  gap: 7px;
+  min-width: 0;
+}
+.field > span:first-child {
+  font-size: 13px;
+  font-weight: 570;
+}
+.field small {
+  font-size: 12px;
+  font-weight: 400;
+}
+.error {
+  font-size: 13px;
+}
+.toast {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  position: fixed;
+  right: 20px;
+  bottom: 24px;
+  background: #13223d;
+  color: white;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 6px 25px #1625432e;
+  max-width: calc(100% - 40px);
+  z-index: 10;
+}
+.toast > svg {
+  color: #52dfa9;
+  flex-shrink: 0;
+}
+.toast.failed > svg {
+  color: #ff9595;
+}
+.toast button {
+  margin-left: 12px;
+}
