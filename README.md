@@ -1,6 +1,6 @@
 # IncidentFlow — IT Incident Management System
 
-**Prasad Sanjay Kulkarni** · Software Developer Intern technical assessment · Frigga Cloud Labs
+**Abhishek Lipne** · Software Developer Intern technical assessment · Frigga Cloud Labs
 
 IncidentFlow is a MERN application for reporting IT incidents, assigning ownership and tracking recovery. An operator can find a critical outage, update its status, record the repair and reopen the incident if the problem returns.
 
